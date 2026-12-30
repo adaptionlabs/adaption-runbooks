@@ -3,6 +3,7 @@ __pycache__/
 .venv/
 .env
 *.tgz
+*.tar.zst
 *.parquet
 *.jsonl
 .DS_Store
